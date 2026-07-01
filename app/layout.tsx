@@ -31,7 +31,8 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: "Box Breathing Visualizer — Free 4-4-4-4 Breathing Tool",
-    description: "A minimal, free visual guide for the 4-4-4-4 box breathing technique used by Navy SEALs. Reduce stress, improve focus, and regulate your nervous system in minutes.",
+    description:
+      "A minimal, free visual guide for the 4-4-4-4 box breathing technique used by Navy SEALs. Reduce stress, improve focus, and regulate your nervous system in minutes.",
     siteName: "Box Breathing Visualizer",
     locale: "en_US",
     type: "website",
@@ -39,7 +40,8 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Box Breathing Visualizer — Free 4-4-4-4 Breathing Tool",
-    description: "A minimal, free visual guide for the 4-4-4-4 box breathing technique used by Navy SEALs.",
+    description:
+      "A minimal, free visual guide for the 4-4-4-4 box breathing technique used by Navy SEALs.",
   },
   robots: {
     index: true,
