@@ -14,7 +14,10 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Box Breathing Visualizer — Free 4-4-4-4 Breathing Tool",
+  title: {
+    template: "%s | Box Breathing Visualizer",
+    default: "Box Breathing Visualizer — Free 4-4-4-4 Breathing Tool",
+  },
   description:
     "A minimal, free visual guide for the 4-4-4-4 box breathing technique used by Navy SEALs. Reduce stress, improve focus, and regulate your nervous system in minutes.",
   keywords: [
@@ -26,6 +29,22 @@ export const metadata: Metadata = {
     "mindfulness",
     "Navy SEAL breathing",
   ],
+  openGraph: {
+    title: "Box Breathing Visualizer — Free 4-4-4-4 Breathing Tool",
+    description: "A minimal, free visual guide for the 4-4-4-4 box breathing technique used by Navy SEALs. Reduce stress, improve focus, and regulate your nervous system in minutes.",
+    siteName: "Box Breathing Visualizer",
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Box Breathing Visualizer — Free 4-4-4-4 Breathing Tool",
+    description: "A minimal, free visual guide for the 4-4-4-4 box breathing technique used by Navy SEALs.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default function RootLayout({

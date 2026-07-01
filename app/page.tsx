@@ -1,8 +1,9 @@
+import type { Metadata } from "next";
 import BreathingVisualizer from "../src/components/BreathingVisualizer";
 import BgPicker from "../src/components/BgPicker";
 
-export const metadata = {
-  title: "Box Breathing Visualizer & Stress Relief Tools",
+export const metadata: Metadata = {
+  title: "Home",
   description:
     "A free, minimal, zero-distraction tool to guide your breathing practice. Lower stress, reduce cortisol, and improve focus.",
 };
@@ -25,7 +26,7 @@ export default function Home() {
         name: "Does box breathing work for panic attacks?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. During a panic attack, your breathing becomes shallow and rapid. Box breathing forces your body into a deep, rhythmic pattern, signaling to your brain that you are safe and helping to deactivate the 'fight or flight' response.",
+          text: "Yes. During a panic attack, your breathing becomes shallow and rapid. Box breathing forces your body into a deep, rhythmic pattern, signaling to your brain that you are safe and helping to deactivate the &quot;fight or flight&quot; response.",
         },
       },
       {
@@ -169,7 +170,8 @@ export default function Home() {
                     Yes. During a panic attack, your breathing becomes shallow
                     and rapid. Box breathing forces your body into a deep,
                     rhythmic pattern, signaling to your brain that you are safe
-                    and helping to deactivate the "fight or flight" response.
+                    and helping to deactivate the &quot;fight or flight&quot;
+                    response.
                   </p>
                 </details>
 
